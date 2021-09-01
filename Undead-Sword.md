@@ -1,7 +1,7 @@
 # Crafting
 Crafted using two compressed rotten flesh and an iron sword.
 
-![Undead Sword Crafting Recipe](https://drive.google.com/file/d/14xO05j1J_K5MbO5Yc7Fi95e6T7RjjbIZ/view?usp=sharing)
+![Undead Sword Crafting Recipe](https://i.imgur.com/WEPRS0Q.png)
 
 # Usage
 A relatively cheap weapon that is extremely effective against undead enemies.
