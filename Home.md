@@ -1,2 +1,2 @@
 # Simpcraft Wiki
-Where to find item recipes, uses, and what has been added to the SimpCraft server.
+A collection of information for new mechanics and custom items on the 1.17 SimpCraft Minecraft server.
