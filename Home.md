@@ -1,5 +1,5 @@
 # Simpcraft Wiki
-A collection of information for new mechanics and custom items on the 1.18.2 SimpCraft Minecraft server.
+A collection of information for new mechanics and custom items on the 1.19.2 SimpCraft Minecraft server.
 
 ## Quick Links
 * [Tools](https://github.com/heyyitstim/SimpCraftSuite/wiki/Tools)
